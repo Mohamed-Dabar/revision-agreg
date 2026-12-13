@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notre Appart</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Notre Appart">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0c;color:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center}img{width:120px;height:120px;border-radius:27px}a{color:#ff8fa3}</style>
+</head>
+<body>
+<main><img src="apple-touch-icon.png" alt=""><h1 style="font-size:28px;margin:16px 0 4px">Notre Appart</h1><p id="aide">Pour l'icône : Partager → Sur l'écran d'accueil.</p><p><a id="go" href="https://claude.ai/artifact/Ba8B3XGg6mB9s9JwtaSQHu">Ouvrir l'appli</a></p></main>
+<script>
+// Ouverte depuis l'écran d'accueil : aller directement à l'appli.
+if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) location.replace(document.getElementById('go').href);
+</script>
+</body>
+</html>
