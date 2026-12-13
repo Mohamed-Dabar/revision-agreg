@@ -5,7 +5,7 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#0b1b3a",
+ "background_color": "#111111",
  "theme_color": "#0b1b3a",
  "description": "Révision de l'agrégation d'économie et gestion, option A : fiches, flashcards, QCM, sujets chronométrés.",
  "icons": [
